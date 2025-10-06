@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Binary Search 3D Visualization</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Binary Search Visualization</h1>
+    <p>Interactive Simulation of Binary Search Algorithm</p>
+
+    <div class="img-container">
+      <img src="bs.png" alt="Binary Search Illustration" class="floating-img">
+    </div>
+  </header>
+
+  <main>
+    <div class="input-card">
+      <input
+        type="text"
+        id="arrayInput"
+        placeholder="Enter sorted numbers (e.g. 10,20,30,40,50)"
+      />
+      <input type="number" id="targetInput" placeholder="Enter target" />
+      <button id="startBtn">Start Search</button>
+    </div>
+
+    <div class="array-section">
+      <div class="array-container" id="arrayContainer"></div>
+    </div>
+
+    <div id="status" class="status-box"></div>
+  </main>
+
+  <footer>
+    <p>Designed by <strong>Srushti Garad</strong> | CAL</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
